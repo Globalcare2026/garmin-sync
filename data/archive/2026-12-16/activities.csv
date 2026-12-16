@@ -1,0 +1,2 @@
+activityId,startTime,name,type,durationSec,distanceM,avgHR,maxHR,calories,aerobicTE,anaerobicTE,activityTrainingLoad,vo2Max
+25309642913,2026-12-06 12:21:15,Winterswijk Laufen,running,3198.589111328125,7694.509765625,141.0,171.0,710.0,3.9000000953674316,0.0,118.03695678710938,43.0
