@@ -1,4 +1,5 @@
 date,totalHours,deepHours,lightHours,remHours,awakeHours,overallScore,qualityScore,durationScore,avgSleepStress,averageRespiration
+2026-12-17,5.98,1.95,3.02,1.02,0.3,77,,,23.0,14.0
 2026-12-16,5.5,0.97,3.98,0.55,0.1,72,,,20.0,15.0
 2026-12-15,8.03,0.82,6.48,0.73,0.15,81,,,14.0,14.0
 2026-12-14,5.83,1.2,3.48,1.15,0.08,77,,,25.0,15.0
@@ -12,4 +13,3 @@ date,totalHours,deepHours,lightHours,remHours,awakeHours,overallScore,qualitySco
 2026-12-06,6.98,1.05,4.67,1.27,0.0,84,,,22.0,14.0
 2026-12-05,,0.0,0.0,0.0,0.0,,,,,
 2026-12-04,6.08,0.93,3.67,1.48,0.0,83,,,17.0,14.0
-2026-12-03,6.6,1.2,3.47,1.93,0.02,83,,,22.0,15.0
