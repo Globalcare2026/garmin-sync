@@ -1,4 +1,5 @@
 date,score,level,sleepScore,sleepHistoryFactor,recoveryTime,acuteLoad,hrvWeeklyAverage,stressHistoryFactor
+2027-01-01,16,POOR,44,POOR,369,65,38,POOR
 2026-12-31,19,POOR,46,MODERATE,202,87,40,MODERATE
 2026-12-30,38,LOW,61,MODERATE,0,126,41,MODERATE
 2026-12-29,45,LOW,79,POOR,74,165,41,MODERATE
@@ -12,4 +13,3 @@ date,score,level,sleepScore,sleepHistoryFactor,recoveryTime,acuteLoad,hrvWeeklyA
 2026-12-21,9,POOR,58,POOR,1905,171,40,POOR
 2026-12-20,32,LOW,48,POOR,102,0,39,POOR
 2026-12-19,37,LOW,52,MODERATE,115,0,41,POOR
-2026-12-18,75,HIGH,68,MODERATE,0,0,43,POOR
